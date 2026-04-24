@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastronomie & Restauration</title>
+  <style>
+    :root{
+      --green-dark:#214a34;
+      --green:#6a8b4c;
+      --gold:#b08a2d;
+      --brown:#6d4a25;
+      --beige:#f5eee4;
+      --beige-2:#fbf6ef;
+      --text:#3f4a42;
+      --muted:#6e7a70;
+      --line:#d8d0c4;
+      --light-green:#d6e3ca;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background:#ffffff;
+    }
+
+    .page{
+      width:768px;
+      min-height:1024px;
+      margin:0 auto;
+      position:relative;
+      background:#fff;
+      overflow:hidden;
+    }
+
+    .topbar{
+      height:78px;
+      background:var(--green-dark);
+      color:#d6c38a;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 28px;
+      font-size:12px;
+      letter-spacing:.2px;
+    }
+
+    .topbar .center-title{
+      font-weight:700;
+      text-transform:uppercase;
+    }
+
+    .topbar .right{
+      color:#b7c4b8;
+    }
+
+    .content{
+      padding:36px 66px 58px;
+    }
+
+    .hero{
+      background:var(--brown);
+      color:#fff;
+      padding:24px 22px 22px;
+      margin-bottom:26px;
+      box-shadow:0 1px 0 rgba(0,0,0,.08);
+    }
+
+    .hero h1{
+      margin:0 0 6px;
+      font-size:24px;
+      line-height:1.1;
+    }
+
+    .hero .sub{
+      color:#ddd0bf;
+      font-size:14px;
+    }
+
+    .section-label{
+      color:var(--green);
+      font-size:11px;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.6px;
+      margin-bottom:10px;
+      position:relative;
+      padding-left:0;
+    }
+
+    .section-label::before{
+      content:"";
+      display:block;
+      width:4px;
+      height:46px;
+      background:#d7b14a;
+      position:absolute;
+      left:-12px;
+      top:-2px;
+    }
+
+    h2{
+      margin:0 0 14px;
+      font-size:27px;
+      line-height:1.05;
+      color:#214c36;
+    }
+
+    p{
+      margin:0 0 14px;
+      line-height:1.55;
+      font-size:14px;
+      color:#59655d;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border:1px solid var(--line);
+      margin:30px 0 34px;
+      background:var(--beige-2);
+    }
+
+    .feature{
+      min-height:96px;
+      padding:14px 12px 12px;
+      border-right:1px solid var(--line);
+      position:relative;
+      background:#fcf7f1;
+    }
+
+    .feature:last-child{border-right:none}
+
+    .feature .sq{
+      width:10px;
+      height:10px;
+      background:#3f5d46;
+      margin-bottom:10px;
+    }
+
+    .feature h3{
+      margin:0 0 4px;
+      font-size:13px;
+      color:#6a4f25;
+      line-height:1.2;
+    }
+
+    .feature p{
+      margin:0;
+      font-size:11px;
+      line-height:1.35;
+      color:#7a7267;
+    }
+
+    .gargotes{
+      margin-top:8px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      border:1px solid var(--light-green);
+      width:100%;
+      max-width:440px;
+      background:#fff;
+      margin-top:26px;
+    }
+
+    .card{
+      padding:16px 16px 14px;
+      min-height:170px;
+      border-right:1px solid var(--light-green);
+      position:relative;
+    }
+
+    .card:last-child{border-right:none}
+
+    .num{
+      position:absolute;
+      top:10px;
+      left:14px;
+      font-size:38px;
+      font-weight:700;
+      color:#dce7d3;
+      line-height:1;
+    }
+
+    .card h4{
+      margin:28px 0 8px;
+      font-size:16px;
+      color:#1f4332;
+      line-height:1.15;
+    }
+
+    .card p{
+      font-size:12px;
+      line-height:1.55;
+      color:#667168;
+      margin-bottom:10px;
+    }
+
+    .tag{
+      font-size:11px;
+      font-weight:700;
+      color:#2f4d3b;
+      letter-spacing:.2px;
+    }
+
+    .footer{
+      position:absolute;
+      left:0;
+      right:0;
+      bottom:0;
+      height:35px;
+      background:#1e4a34;
+      color:#a9b6ab;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 20px 0 74px;
+      font-size:10px;
+    }
+
+    .footer .page-no{
+      color:#b9c2b7;
+      padding-right:18px;
+    }
+
+    @media print{
+      body{background:#fff}
+      .page{width:768px; height:1024px; margin:0; page-break-after:always;}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <div class="center-title">CENTRE ÉCOTOURISTIQUE DE VAKINANKARATRA</div>
+      <div class="right">Antsirabe · Madagascar · Groupe Kimony</div>
+    </div>
+
+    <div class="content">
+      <div class="hero">
+        <h1>Gastronomie &amp; Restauration</h1>
+        <div class="sub">Espace Dox · Gargotes Botry</div>
+      </div>
+
+      <div class="section-label">Gastronomie</div>
+      <h2>Espace Dox</h2>
+
+      <p>L'Espace Dox est le restaurant principal du centre. Ici, les saveurs de la cuisine malgache et internationale se rencontrent dans un cadre chaleureux et convivial.</p>
+      <p>Nos chefs valorisent les produits locaux du Vakinankaratra — légumes frais, viandes halal de qualité et épices d'exception — pour composer des menus qui honorent le terroir et ravissent les palais les plus exigeants.</p>
+      <p>Au-delà de son offre culinaire, L’Espace Dox est également un lieu idéal pour accueillir vos événements privés et familiaux, tels que les anniversaires, ainsi que vos événements d’entreprise, incluant ateliers et conférences, dans un cadre adapté et accueillant.</p>
+      <p>Chaque week-end, l’établissement se transforme en véritable espace de rencontre et de divertissement, avec des cabarets, concerts et performances live, accompagnés de nombreuses offres happy hour, pour des moments festifs et conviviaux.</p>
+
+      <div class="features">
+        <div class="feature">
+          <div class="sq"></div>
+          <h3>Cuisine Malagasy</h3>
+          <p>Romazava, ravitoto, vary amin'anana…</p>
+        </div>
+        <div class="feature">
+          <div class="sq"></div>
+          <h3>Grillades &amp; Rôtis</h3>
+          <p>Viandes de la région, marinades maison</p>
+        </div>
+        <div class="feature">
+          <div class="sq"></div>
+          <h3>Produits du terroir</h3>
+          <p>Légumes, fromages et laitages d'Antsirabe</p>
+        </div>
+        <div class="feature">
+          <div class="sq"></div>
+          <h3>Boissons &amp; Desserts</h3>
+          <p>Jus locaux, rhum arrangé, douceurs maison</p>
+        </div>
+      </div>
+
+      <div class="gargotes">
+        <div class="section-label">Restauration populaire</div>
+        <h2>Les Gargotes Botry</h2>
+
+        <p>Un concept unique : trois gargotes authentiques en plein air pour goûter à la vraie cuisine de rue malgache, chaleureuse et généreuse.</p>
+
+        <div class="cards">
+          <div class="card">
+            <div class="num">01</div>
+            <h4>Botry des Grillades</h4>
+            <p>Brochettes, viandes grillées au feu de Bois, pakopako et marinades maison. Le parfum du charbon et des épices locales qui éveillent l'appétit dès l'entrée du centre.</p>
+            <div class="tag">[ Grillades &amp; brochettes ]</div>
+          </div>
+          <div class="card">
+            <div class="num">02</div>
+            <h4>Botry des Douceurs</h4>
+            <p>Snacks, en-cas sucrés, fritters (mofo) et infusions de plantes locales. Le coin idéal pour une pause gourmande entre deux découvertes du village artisanal.</p>
+            <div class="tag">[ Snacks &amp; douceurs ]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>+261 38 31 760 87  |  Antsirabe, Vakinankaratra, Madagascar</div>
+      <div class="page-no">Page 3</div>
+    </div>
+  </div>
+</body>
+</html>
